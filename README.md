@@ -1,4 +1,4 @@
-# iWatchRoadv2
+# iWatchRoadv2 POTHOLE DETECTION
 
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue.svg)](https://www.typescriptlang.org)
